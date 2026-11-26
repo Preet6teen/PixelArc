@@ -1,0 +1,8 @@
+{
+  "public": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/work", "destination": "/work.html" }
+  ]
+}

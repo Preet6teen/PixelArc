@@ -1,0 +1,197 @@
+/* PixelArc - Truus Design Polish & Reset */
+
+:root {
+  --color-light: #f0ebe6;
+  --color-dark: #000000;
+  --color-primary: #f0befa;
+  --color-black: #000000;
+  --color-orange: #f5693c;
+  --color-lightgreen: #e6fab9;
+  --color-offwhite: #f0ebe6;
+  --color-darkgrey: #2d2d2d;
+  --color-darkblue: #4b69f0;
+  --color-green: #2d7864;
+  --color-blue: #82a0ff;
+  --color-maroonred: #a0325a;
+  --color-white: #ffffff;
+  --color-pink: #f0befa;
+  --color-pastelpink: #ffe1f0;
+}
+
+/* Ensure page transition overlay never blocks the content */
+.transition-container {
+  pointer-events: none !important;
+}
+
+.transition-screen {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  display: none !important;
+}
+
+/* Navigation bar always visible */
+.nav-bar {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.nav-bar > * {
+  transform: translateY(0%) rotate(0.001deg) !important;
+}
+
+/* Main container visibility */
+main, .main, .main-wrap {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Video hero responsive embed */
+.vimeo-player {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.vimeo-player__iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw;
+  min-height: 100vh;
+  min-width: 177.77vh;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border: 0;
+}
+
+/* Animated words fallback visibility */
+[data-transition-words] [data-single-word],
+.single-word {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* WhatsApp modal popup protection */
+.modal-whatsapp {
+  pointer-events: none !important;
+}
+
+[data-modal-whatsapp-status="active"] .modal-whatsapp {
+  pointer-events: auto !important;
+}
+
+/* PixelArc Official Logo System */
+.nav-bar__logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-bar__logo-img {
+  width: 100%;
+  height: 100%;
+  max-height: 2.5em;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  transition: opacity 0.25s ease;
+}
+
+/* Default & Dark Nav Theme: White Logo */
+.nav-bar__logo-img.is--white {
+  display: block;
+}
+.nav-bar__logo-img.is--black {
+  display: none;
+}
+
+/* Light Nav Theme: Black Logo */
+[data-theme-nav="light"] .nav-bar__logo-img.is--white {
+  display: none !important;
+}
+[data-theme-nav="light"] .nav-bar__logo-img.is--black {
+  display: block !important;
+}
+
+/* Work Modal Active: Black Logo */
+[data-theme-nav] [data-modal-work-status="active"] .nav-bar__logo-img.is--white {
+  display: none !important;
+}
+[data-theme-nav] [data-modal-work-status="active"] .nav-bar__logo-img.is--black {
+  display: block !important;
+}
+
+/* Transition Screen Overlay Logo */
+.transition-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.transition-logo__img {
+  width: 100%;
+  height: 100%;
+  max-height: 2.5em;
+  object-fit: contain;
+  display: block;
+}
+
+/* Footer Large Brand Logo */
+.footer__row-logo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.footer-logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-left: 50px;
+  padding-right: 50px;
+  box-sizing: border-box;
+}
+
+.footer-logo__before {
+  padding-top: calc((100% - 100px) * (298 / 1574)) !important;
+  min-height: 180px;
+}
+
+.footer-logo__img {
+  position: absolute;
+  left: 50px !important;
+  right: 50px !important;
+  width: calc(100% - 100px) !important;
+  height: auto !important;
+  bottom: 0% !important;
+  top: auto !important;
+  transform: none !important;
+  display: block !important;
+  object-fit: fill !important;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 767px) {
+  .footer-logo {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .footer-logo__before {
+    padding-top: calc((100% - 40px) * (298 / 1574)) !important;
+    min-height: 70px;
+  }
+  .footer-logo__img {
+    left: 20px !important;
+    right: 20px !important;
+    width: calc(100% - 40px) !important;
+  }
+}
+
+
+
