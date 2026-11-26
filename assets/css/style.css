@@ -153,14 +153,12 @@ main, .main, .main-wrap {
   align-items: center;
   justify-content: center;
   width: 100%;
-  padding-left: 50px;
-  padding-right: 50px;
   box-sizing: border-box;
 }
 
 .footer-logo__before {
-  padding-top: calc((100% - 100px) * (298 / 1574)) !important;
-  min-height: 180px;
+  padding-top: calc((100% - 100px) / 2.993) !important;
+  min-height: 200px;
 }
 
 .footer-logo__img {
@@ -168,23 +166,20 @@ main, .main, .main-wrap {
   left: 50px !important;
   right: 50px !important;
   width: calc(100% - 100px) !important;
-  height: auto !important;
-  bottom: 0% !important;
-  top: auto !important;
+  height: 100% !important;
+  bottom: 0 !important;
+  top: 0 !important;
   transform: none !important;
   display: block !important;
-  object-fit: fill !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
   pointer-events: none;
 }
 
 @media screen and (max-width: 767px) {
-  .footer-logo {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
   .footer-logo__before {
-    padding-top: calc((100% - 40px) * (298 / 1574)) !important;
-    min-height: 70px;
+    padding-top: calc((100% - 40px) / 2.993) !important;
+    min-height: 100px;
   }
   .footer-logo__img {
     left: 20px !important;
