@@ -154,6 +154,7 @@ main, .main, .main-wrap {
   justify-content: center;
   width: 100%;
   box-sizing: border-box;
+  overflow: visible !important;
 }
 
 .footer-logo__before {
@@ -173,7 +174,19 @@ main, .main, .main-wrap {
   display: block !important;
   object-fit: contain !important;
   object-position: center bottom !important;
-  pointer-events: none;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+/* Footer Interactive Floating Stickers */
+.footer-sticker {
+  z-index: 5 !important;
+  pointer-events: auto !important;
+  cursor: grab !important;
+}
+
+.footer-sticker:active {
+  cursor: grabbing !important;
 }
 
 @media screen and (max-width: 767px) {
